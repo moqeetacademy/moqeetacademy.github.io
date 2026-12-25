@@ -16,6 +16,8 @@
     --text-dark: #1a1a1a;
     --text-gray: #4a4a4a;
     --border-light: #e0e0e0;
+    --light-green: #e8f5ef;
+    --border: #d5e8dd;
     --white: #ffffff;
     --shadow: rgba(27, 67, 50, 0.1);
 }
@@ -216,6 +218,13 @@ header {
 .btn-whatsapp:hover {
     background-color: #1da851;
     color: var(--white);
+}
+
+/* Button for something that is not available yet */
+.btn-disabled {
+    background-color: var(--border-light);
+    color: var(--text-gray);
+    cursor: default;
 }
 
 /* ===== HERO SECTION ===== */
@@ -772,18 +781,64 @@ table tr:hover {
     background-color: var(--bg-warm);
 }
 
+/* ===== PDF PRICE TABLE ===== */
+.price-table {
+    max-width: 760px;
+    margin: 0 auto 2rem;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px var(--shadow);
+    color: var(--text-dark);
+}
+
+.price-table th { border-bottom: 3px solid var(--accent-gold); }
+.price-table th, .price-table td { text-align: center; }
+.price-table td:first-child { font-weight: 600; color: var(--primary-green); }
+
+@media (max-width: 480px) {
+    .price-table { font-size: 0.85rem; }
+    .price-table th, .price-table td { padding: 0.6rem 0.35rem; }
+}
+
+/* ===== BLOG ===== */
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.blog-card {
+    background-color: var(--white);
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 4px 15px var(--shadow);
+}
+
+.blog-card h2 { font-size: 1.35rem; }
+
+.blog-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    font-size: 0.875rem;
+}
+
+.blog-category { color: var(--accent-gold); font-weight: 700; }
+.blog-date { color: var(--text-gray); }
+.blog-coming-soon { text-align: center; margin-top: 3rem; }
+
+/* ===== LONG TEXT PAGES (privacy policy) ===== */
+.content-wrapper { max-width: 900px; margin: 0 auto; }
+.content-wrapper h2 { margin-top: 2rem; }
+
 /* ===== RESPONSIVE DESIGN ===== */
-@media (max-width: 768px) {
-    h1 { font-size: 2rem; }
-    h2 { font-size: 1.75rem; }
-    h3 { font-size: 1.25rem; }
-    
-    .section { padding: 40px 0; }
-    
+/* The 7-item menu does not fit on one line below 960px */
+@media (max-width: 960px) {
     .nav-menu {
         position: fixed;
         left: -100%;
-        top: 70px;
+        top: 76px;
         flex-direction: column;
         background-color: var(--white);
         width: 100%;
@@ -805,6 +860,14 @@ table tr:hover {
     .mobile-menu-toggle {
         display: block;
     }
+}
+
+@media (max-width: 768px) {
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.75rem; }
+    h3 { font-size: 1.25rem; }
+    
+    .section { padding: 40px 0; }
     
     .hero h1 {
         font-size: 2rem;

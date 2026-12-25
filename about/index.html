@@ -8,31 +8,23 @@
   <link rel="canonical" href="https://moqeet.com/about/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/assets/css/style.css" />
   <style>
     /* About Page Specific Styles */
-    .breadcrumb-bar {
-      background: #f3ebdf;
-      padding: 14px 0;
-      color: #3b3b3b;
-      font-size: 0.95rem;
-    }
-    .breadcrumb-bar a { color: #3b3b3b; text-decoration: none; }
-
     .about-hero {
-      background-color: #113927;
-      background-image: radial-gradient(rgba(255,255,255,0.02) 1px, transparent 1px), linear-gradient(135deg, #113927 0%, #0a2b1b 100%);
+      background-color: var(--primary-green);
+      background-image: radial-gradient(rgba(255,255,255,0.02) 1px, transparent 1px), linear-gradient(135deg, var(--primary-green) 0%, #0f2920 100%);
       background-size: 30px 30px, cover;
       color: white;
-      padding: 120px 0 80px;
+      padding: 80px 0;
       text-align: center;
       position: relative;
     }
     .about-hero .badge {
       display: inline-block;
       background: rgba(212,160,23,0.12);
-      color: #D4A017;
+      color: var(--accent-gold);
       padding: 10px 18px;
       border-radius: 999px;
       font-weight: 700;
@@ -40,14 +32,14 @@
       margin-bottom: 18px;
     }
     .about-hero h1 {
-      font-size: 3.6rem;
+      font-size: 3rem;
       line-height: 1.05;
       margin: 0.6rem 0 0.8rem;
       font-family: 'Fraunces', serif;
       font-weight: 700;
       color: white;
     }
-    .about-hero h1 .accent { color: #D4A017; }
+    .about-hero h1 .accent { color: var(--accent-gold); }
     .about-hero p {
       font-size: 1.125rem;
       color: rgba(255, 255, 255, 0.9);
@@ -60,7 +52,7 @@
     .about-section h2 {
       font-family: 'Fraunces', serif;
       font-size: 2rem;
-      color: #1B4332;
+      color: var(--primary-green);
       margin-bottom: 2rem;
       text-align: center;
     }
@@ -82,7 +74,7 @@
       min-width: 320px;
       border-radius: 8px;
       object-fit: cover;
-      border: 3px solid #1B4332;
+      border: 3px solid var(--primary-green);
     }
     .founder-info { width: 50%; }
 
@@ -94,12 +86,12 @@
     .founder-info h3 {
       font-family: 'Fraunces', serif;
       font-size: 1.5rem;
-      color: #1B4332;
+      color: var(--primary-green);
       margin-bottom: 0.5rem;
     }
     .founder-info .role {
       font-size: 0.9rem;
-      color: #D4A017;
+      color: var(--accent-gold);
       font-weight: 600;
       text-transform: uppercase;
       margin-bottom: 1rem;
@@ -113,7 +105,7 @@
     }
     .story-block h3 {
       font-family: 'Fraunces', serif;
-      color: #1B4332;
+      color: var(--primary-green);
       font-size: 1.3rem;
       margin-bottom: 1rem;
     }
@@ -123,14 +115,14 @@
       margin-bottom: 1rem;
     }
     .pull-quote {
-      background: #1B4332;
+      background: var(--primary-green);
       color: white;
       padding: 2.5rem;
       border-radius: 8px;
       margin: 2rem 0;
       font-style: italic;
       font-size: 1.1rem;
-      border-left: 4px solid #D4A017;
+      border-left: 4px solid var(--accent-gold);
     }
     .pull-quote::before {
       content: '"';
@@ -143,18 +135,18 @@
       font-size: 0.9rem;
       font-style: normal;
       margin-top: 1rem;
-      color: #D4A017;
+      color: var(--accent-gold);
       font-weight: 600;
     }
     .values-section {
-      background: #f9f9f9;
+      background: var(--bg-warm);
       padding: 2rem;
       border-radius: 8px;
       margin: 2rem 0;
     }
     .values-section h3 {
       font-family: 'Fraunces', serif;
-      color: #1B4332;
+      color: var(--primary-green);
       font-size: 1.2rem;
       margin-bottom: 0.5rem;
     }
@@ -177,7 +169,7 @@
       gap: 28px;
     }
     .offer-card {
-      background: #fbf7f0;
+      background: var(--white);
       border: 1px solid rgba(27,67,50,0.06);
       border-radius: 12px;
       padding: 28px;
@@ -186,8 +178,8 @@
     .offer-icon {
       width: 56px;
       height: 56px;
-      background: #143a2b;
-      color: #D4A017;
+      background: var(--primary-green);
+      color: var(--accent-gold);
       border-radius: 12px;
       display: inline-flex;
       align-items: center;
@@ -195,18 +187,18 @@
       font-size: 24px;
       margin-bottom: 16px;
     }
-    .offer-card h3 { font-family: 'Fraunces', serif; color: #143a2b; margin-bottom: 8px; }
+    .offer-card h3 { font-family: 'Fraunces', serif; color: var(--primary-green); margin-bottom: 8px; }
     .offer-card p { color: #6b6b6b; line-height: 1.7; }
     .offer-pill { display: inline-block; margin-top: 16px; background: #e9f6ea; color: #1B7a4a; padding: 10px 16px; border-radius: 999px; font-weight:700; }
     .value-item {
       padding: 1.5rem;
       background: white;
-      border-left: 4px solid #D4A017;
+      border-left: 4px solid var(--accent-gold);
       border-radius: 4px;
     }
     .value-item h4 {
       font-family: 'Fraunces', serif;
-      color: #1B4332;
+      color: var(--primary-green);
       margin-bottom: 0.5rem;
       font-size: 1rem;
     }
@@ -236,29 +228,34 @@
 </head>
 <body>
 
-<!-- HEADER & NAVIGATION -->
-<header>
-    <nav class="container">
-        <div class="navbar">
-            <a href="/" class="logo">Moqeet <span>Academy</span></a>
-            <ul class="nav-menu">
-                <li><a href="/">Home</a></li>
-                <li><a href="/notes/">Notes</a></li>
-                <li><a href="/premium-notes/">Premium Notes</a></li>
-                <li><a href="/tutoring/">Tutoring</a></li>
-                <li><a href="/about/">About</a></li>
-                <li><a href="/blog/">Blog</a></li>
-                <li><a href="/contact/">Contact</a></li>
-            </ul>
-            <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">☰</button>
-        </div>
-    </nav>
-</header>
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <nav class="container">
+            <div class="navbar">
+                <a href="/" class="logo">Moqeet <span>Academy</span></a>
+                <ul class="nav-menu">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/notes/">Notes</a></li>
+                    <li><a href="/premium-notes/">Premium Notes</a></li>
+                    <li><a href="/tutoring/">Tutoring</a></li>
+                    <li><a href="/about/">About</a></li>
+                    <li><a href="/blog/">Blog</a></li>
+                    <li><a href="/contact/">Contact</a></li>
+                </ul>
+                <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">☰</button>
+            </div>
+        </nav>
+    </header>
 
 <!-- BREADCRUMB -->
-<div class="breadcrumb-bar">
-  <div class="container"> <a href="/">Home</a> &nbsp; › &nbsp; About</div>
-</div>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <div class="container">
+            <ul class="breadcrumb-list">
+                <li><a href="/">Home</a></li>
+                <li>About</li>
+            </ul>
+        </div>
+    </nav>
 
 <!-- ABOUT HERO SECTION -->
 <section class="about-hero">
@@ -349,7 +346,7 @@
 <!-- WHY WHATSAPP SECTION -->
 <section class="about-section">
   <div class="container">
-    <h2 style="text-align:center; font-family: 'Fraunces', serif; color:#143a2b;">Why WhatsApp, Not a Fancy App</h2>
+    <h2 style="text-align:center; font-family: 'Fraunces', serif; color:var(--primary-green);">Why WhatsApp, Not a Fancy App</h2>
     <div style="max-width:900px; margin:16px auto; color:#4a4a4a; line-height:1.8;">
       <p>You might wonder — why WhatsApp? Why not a proper app with payments and downloads?</p>
 
@@ -363,7 +360,7 @@
 <!-- OFFERS SECTION -->
 <section class="offers-section">
   <div class="container">
-    <h2 style="text-align:center; font-family: 'Fraunces', serif; color:#143a2b;">What Moqeet Academy Offers</h2>
+    <h2 style="text-align:center; font-family: 'Fraunces', serif; color:var(--primary-green);">What Moqeet Academy Offers</h2>
     <p style="text-align:center; color:#6b6b6b; max-width:800px; margin:8px auto 28px;">Three ways we help Pakistani students succeed in Class 9 and Class 10 NBF exams.</p>
     <div class="offers-grid">
       <div class="offer-card">
@@ -399,55 +396,55 @@
   </div>
 </section>
 
-<!-- FOOTER -->
-<footer>
-  <div class="container">
-    <div class="footer-content">
-      <!-- About Section -->
-      <div class="footer-section">
-        <h3>Moqeet Academy</h3>
-        <p>Free Class 9 and Class 10 notes for Physics, Chemistry, and Computer Science. NBF syllabus aligned for FBISE, Punjab Board, and all Pakistan students.</p>
-      </div>
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <!-- About Section -->
+                <div class="footer-section">
+                    <h3>Moqeet Academy</h3>
+                    <p>Free Class 9 and Class 10 notes for Physics, Chemistry, and Computer Science. NBF syllabus aligned for FBISE, Punjab Board, and all Pakistan students.</p>
+                </div>
 
-      <!-- Quick Links -->
-      <div class="footer-section">
-        <h3>Quick Links</h3>
-        <ul>
-          <li><a href="/">Home</a></li>
-          <li><a href="/notes/">Free Notes</a></li>
-          <li><a href="/premium-notes/">Premium Notes</a></li>
-          <li><a href="/tutoring/">Online Tutoring</a></li>
-          <li><a href="/about/">About</a></li>
-          <li><a href="/faq/">FAQ</a></li>
-          <li><a href="/blog/">Blog</a></li>
-        </ul>
-      </div>
+                <!-- Quick Links -->
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/notes/">Free Notes</a></li>
+                        <li><a href="/premium-notes/">Premium Notes</a></li>
+                        <li><a href="/tutoring/">Online Tutoring</a></li>
+                        <li><a href="/about/">About</a></li>
+                        <li><a href="/faq/">FAQ</a></li>
+                        <li><a href="/blog/">Blog</a></li>
+                    </ul>
+                </div>
 
-      <!-- Subjects -->
-      <div class="footer-section">
-        <h3>Subjects</h3>
-        <ul>
-          <li><a href="/notes/class-9/physics/">Physics Notes</a></li>
-          <li><a href="/notes/class-9/chemistry/">Chemistry Notes</a></li>
-          <li><a href="/notes/class-9/computer-science/">Computer Science Notes</a></li>
-        </ul>
-      </div>
+                <!-- Subjects -->
+                <div class="footer-section">
+                    <h3>Subjects</h3>
+                    <ul>
+                        <li><a href="/notes/class-9/physics/">Physics Notes</a></li>
+                        <li><a href="/notes/class-9/chemistry/">Chemistry Notes</a></li>
+                        <li><a href="/notes/class-9/computer-science/">Computer Science Notes</a></li>
+                    </ul>
+                </div>
 
-      <!-- Contact -->
-      <div class="footer-section">
-        <h3>Contact Us</h3>
-        <p>WhatsApp: <a href="https://wa.me/923315162406" target="_blank" rel="noopener noreferrer">+92 331 5162406</a></p>
-        <p>Website: <a href="https://moqeet.com">moqeet.com</a></p>
-        <p><a href="/contact/">Contact Form</a></p>
-        <p><a href="/privacy-policy/">Privacy Policy</a></p>
-      </div>
-    </div>
+                <!-- Contact -->
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>WhatsApp: <a href="https://wa.me/923315162406" target="_blank" rel="noopener noreferrer">+92 331 5162406</a></p>
+                    <p>Website: <a href="https://moqeet.com">https://moqeet.com</a></p>
+                    <p><a href="/contact/">Contact Form</a></p>
+                    <p><a href="/privacy-policy/">Privacy Policy</a></p>
+                </div>
+            </div>
 
-    <div class="footer-bottom">
-      <p>© <span class="current-year"></span> Moqeet Academy. All rights reserved. | <a href='/faq/'>FAQ</a> | <a href='/privacy-policy/'>Privacy Policy</a> | <a href='/contact/'>Contact</a></p>
-    </div>
-  </div>
-</footer>
+            <div class="footer-bottom">
+                <p>&copy; <span class="current-year">2026</span> Moqeet Academy. All rights reserved. Free Class 9 &amp; 10 Notes for NBF Syllabus Pakistan.</p>
+            </div>
+        </div>
+    </footer>
 
 <script src="/assets/js/main.js"></script>
 </body>

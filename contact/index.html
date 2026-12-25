@@ -7,58 +7,9 @@
   <title>Contact Us | Moqeet Academy</title>
   <link rel="canonical" href="https://moqeet.com/contact/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css">
   <style>
-    :root {
-      --green: #006d5b;
-      --dark-green: #004d3f;
-      --gold: #f59e0b;
-      --bg: #f8fffe;
-      --text: #1f2937;
-      --light-green: #f0fdf4;
-      --border: #e5e7eb;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
-    a { color: var(--green); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-
-    /* ── Header ── */
-    .site-header { background: var(--green); color: #fff; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 12px rgba(0,0,0,.15); }
-    .header-container { display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 16px; }
-    .header-container .logo a { font-family: 'Fraunces', serif; font-size: 1.4rem; font-weight: 700; color: var(--gold); text-decoration: none; }
-    .main-nav ul { list-style: none; display: flex; gap: 20px; padding: 0; margin: 0; }
-    .main-nav ul li a { color: #cde8d8; font-size: .9rem; font-weight: 500; text-decoration: none; }
-    .main-nav ul li a:hover, .main-nav ul li a.active { color: #fff; }
-    .header-cta a { background: var(--gold); color: #fff; padding: 8px 18px; border-radius: 6px; font-size: .85rem; font-weight: 600; white-space: nowrap; text-decoration: none; }
-    @media(max-width:700px) { .main-nav { display: none; } }
-
-    /* ── Breadcrumb ── */
-    .breadcrumb { background: var(--light-green); padding: 10px 32px; font-size: .82rem; color: #555; border-bottom: 1px solid var(--border); }
-    .breadcrumb a { color: var(--green); }
-    .breadcrumb span { margin: 0 6px; color: #aaa; }
-
-    /* ── Hero ── */
-    .contact-hero {
-      background: linear-gradient(135deg, var(--green) 0%, #00897b 100%);
-      color: #fff;
-      padding: 64px 24px 56px;
-      text-align: center;
-    }
-    .contact-hero h1 {
-      font-family: 'Fraunces', serif;
-      font-size: 2.4rem;
-      margin-bottom: 12px;
-      color: #fff;
-    }
-    .contact-hero p {
-      font-size: 1.1rem;
-      color: #c8e6d4;
-      max-width: 500px;
-      margin: 0 auto;
-    }
-
     /* ── Main Layout ── */
     .contact-section {
       max-width: 1100px;
@@ -79,15 +30,16 @@
     .info-panel h2 {
       font-family: 'Fraunces', serif;
       font-size: 1.7rem;
-      color: var(--green);
+      color: var(--primary-green);
       margin-bottom: 10px;
     }
     .info-panel > p {
-      color: #4b5563;
+      color: var(--text-gray);
       margin-bottom: 28px;
       font-size: .97rem;
     }
     .info-panel ul {
+      margin-left: 0;
       list-style: none;
       margin-bottom: 36px;
     }
@@ -95,7 +47,7 @@
       padding: 8px 0 8px 28px;
       position: relative;
       font-size: .95rem;
-      color: #374151;
+      color: var(--text-gray);
       border-bottom: 1px solid var(--border);
     }
     .info-panel ul li:last-child { border: none; }
@@ -103,7 +55,7 @@
       content: '✓';
       position: absolute;
       left: 0;
-      color: var(--green);
+      color: var(--primary-green);
       font-weight: 700;
     }
 
@@ -120,7 +72,7 @@
       box-shadow: 0 2px 8px rgba(0,0,0,.04);
       transition: box-shadow .2s, transform .2s;
     }
-    .method-card:hover { box-shadow: 0 6px 20px rgba(0,109,91,.12); transform: translateY(-2px); }
+    .method-card:hover { box-shadow: 0 6px 20px rgba(27,67,50,.12); transform: translateY(-2px); }
     .method-icon {
       font-size: 1.8rem;
       width: 48px;
@@ -135,11 +87,11 @@
     .method-card .method-body h3 {
       font-family: 'Fraunces', serif;
       font-size: 1rem;
-      color: var(--green);
+      color: var(--primary-green);
       margin-bottom: 4px;
     }
-    .method-card .method-body p { font-size: .88rem; color: #6b7280; margin: 0; }
-    .method-card .method-body a { color: var(--green); font-weight: 600; }
+    .method-card .method-body p { font-size: .88rem; color: var(--text-gray); margin: 0; }
+    .method-card .method-body a { color: var(--primary-green); font-weight: 600; }
 
     /* ── Form Panel ── */
     .form-panel {
@@ -152,7 +104,7 @@
     .form-panel h2 {
       font-family: 'Fraunces', serif;
       font-size: 1.5rem;
-      color: var(--green);
+      color: var(--primary-green);
       margin-bottom: 24px;
       padding-bottom: 16px;
       border-bottom: 2px solid var(--light-green);
@@ -162,7 +114,7 @@
       display: block;
       font-size: .88rem;
       font-weight: 600;
-      color: #374151;
+      color: var(--text-gray);
       margin-bottom: 7px;
     }
     .form-group input,
@@ -174,7 +126,7 @@
       border-radius: 8px;
       font-size: .95rem;
       font-family: 'DM Sans', sans-serif;
-      color: var(--text);
+      color: var(--text-dark);
       background: #fafafa;
       transition: border-color .2s, box-shadow .2s;
       outline: none;
@@ -182,8 +134,8 @@
     .form-group input:focus,
     .form-group select:focus,
     .form-group textarea:focus {
-      border-color: var(--green);
-      box-shadow: 0 0 0 3px rgba(0,109,91,.1);
+      border-color: var(--primary-green);
+      box-shadow: 0 0 0 3px rgba(27,67,50,.1);
       background: #fff;
     }
     .form-group textarea { resize: vertical; min-height: 120px; }
@@ -219,11 +171,11 @@
     .faq-preview-inner h2 {
       font-family: 'Fraunces', serif;
       font-size: 1.8rem;
-      color: var(--green);
+      color: var(--primary-green);
       margin-bottom: 8px;
     }
     .faq-preview-inner > p {
-      color: #4b5563;
+      color: var(--text-gray);
       margin-bottom: 36px;
     }
     .faq-accordion { text-align: left; margin-bottom: 28px; }
@@ -237,7 +189,7 @@
     .faq-item-acc summary {
       padding: 16px 20px;
       font-weight: 600;
-      color: var(--green);
+      color: var(--primary-green);
       cursor: pointer;
       list-style: none;
       display: flex;
@@ -250,7 +202,7 @@
       content: '+';
       font-size: 1.3rem;
       font-weight: 300;
-      color: var(--green);
+      color: var(--primary-green);
       transition: transform .3s;
       flex-shrink: 0;
     }
@@ -258,13 +210,13 @@
     .faq-item-acc .faq-body {
       padding: 0 20px 16px;
       font-size: .95rem;
-      color: #4b5563;
+      color: var(--text-gray);
       line-height: 1.7;
       border-top: 1px solid var(--border);
     }
     .view-faq-btn {
       display: inline-block;
-      background: var(--green);
+      background: var(--primary-green);
       color: #fff;
       padding: 12px 28px;
       border-radius: 8px;
@@ -272,104 +224,45 @@
       font-size: .95rem;
       transition: background .2s;
     }
-    .view-faq-btn:hover { background: var(--dark-green); text-decoration: none; color: #fff; }
-
-    /* ── Footer ── */
-    .site-footer {
-      background: #0d3d30;
-      color: #a7c4b5;
-      padding: 48px 24px 0;
-    }
-    .footer-inner {
-      max-width: 1100px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1.6fr 1fr 1fr 1fr;
-      gap: 36px;
-      padding-bottom: 36px;
-      border-bottom: 1px solid rgba(255,255,255,.1);
-    }
-    @media(max-width: 860px) {
-      .footer-inner { grid-template-columns: 1fr 1fr; }
-    }
-    @media(max-width: 540px) {
-      .footer-inner { grid-template-columns: 1fr; }
-    }
-    .footer-brand .footer-logo {
-      font-family: 'Fraunces', serif;
-      font-size: 1.3rem;
-      color: var(--gold);
-      display: block;
-      margin-bottom: 12px;
-    }
-    .footer-brand p {
-      font-size: .88rem;
-      line-height: 1.7;
-      color: rgba(255,255,255,0.9);
-    }
-    .footer-col h4 {
-      font-family: 'Fraunces', serif;
-      color: #fff;
-      font-size: .95rem;
-      margin-bottom: 14px;
-      letter-spacing: .02em;
-    }
-    .footer-col ul { list-style: none; }
-    .footer-col ul li { margin-bottom: 8px; }
-    .footer-col ul li a {
-      color: #fff;
-      font-size: .88rem;
-      transition: color .2s;
-      text-decoration: none;
-    }
-    .footer-col ul li a:hover { color: var(--gold); text-decoration: none; }
-    .footer-col p { font-size: .88rem; color: #fff; margin-bottom: 6px; }
-    .footer-col a { color: #fff; }
-    .footer-col a:hover { color: var(--gold); }
-    .footer-bottom {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 20px 0;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-    .footer-bottom p { font-size: .8rem; color: rgba(255,255,255,0.85); }
-    .footer-bottom a { color: rgba(255,255,255,0.85); }
-    .footer-bottom a:hover { color: var(--gold); }
+    .view-faq-btn:hover { background: #0f2920; text-decoration: none; color: #fff; }
   </style>
 </head>
 <body>
 
-<header class="site-header">
-  <div class="header-container">
-    <div class="logo"><a href="/">Moqeet Academy</a></div>
-    <nav class="main-nav">
-      <ul>
-        <li><a href="/">Home</a></li>
-        <li><a href="/notes/">Notes</a></li>
-        <li><a href="/premium-notes/">Premium Notes</a></li>
-        <li><a href="/tutoring/">Tutoring</a></li>
-        <li><a href="/faq/">FAQ</a></li>
-        <li><a href="/contact/" class="active">Contact</a></li>
-      </ul>
-    </nav>
-    <div class="header-cta">
-      <a href="https://wa.me/923315162406" target="_blank">Free Trial Class</a>
-    </div>
-  </div>
-</header>
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <nav class="container">
+            <div class="navbar">
+                <a href="/" class="logo">Moqeet <span>Academy</span></a>
+                <ul class="nav-menu">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/notes/">Notes</a></li>
+                    <li><a href="/premium-notes/">Premium Notes</a></li>
+                    <li><a href="/tutoring/">Tutoring</a></li>
+                    <li><a href="/about/">About</a></li>
+                    <li><a href="/blog/">Blog</a></li>
+                    <li><a href="/contact/">Contact</a></li>
+                </ul>
+                <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">☰</button>
+            </div>
+        </nav>
+    </header>
 
-<nav class="breadcrumb">
-  <a href="/">Home</a><span>›</span> Contact
-</nav>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <div class="container">
+            <ul class="breadcrumb-list">
+                <li><a href="/">Home</a></li>
+                <li>Contact</li>
+            </ul>
+        </div>
+    </nav>
 
 <!-- Hero -->
-<section class="contact-hero">
+<section class="hero">
+  <div class="container">
   <h1>Contact Moqeet Academy</h1>
   <p>Get in touch for notes, tutoring, or any questions — we reply fast!</p>
+  </div>
 </section>
 
 <!-- Main Contact Section -->
@@ -407,7 +300,7 @@
           <div class="method-icon">🌐</div>
           <div class="method-body">
             <h3>Website</h3>
-            <p><a href="https://moqeet.com">moqeet.com</a> — browse all free notes online anytime</p>
+            <p><a href="https://moqeet.com">https://moqeet.com</a> — browse all free notes online anytime</p>
           </div>
         </div>
       </div>
@@ -460,7 +353,16 @@
     <div class="faq-accordion">
       <details class="faq-item-acc">
         <summary>How do I get PDF notes?</summary>
-        <div class="faq-body">Contact us on WhatsApp with the chapter name. Pay Rs 50 per chapter or Rs 350 for complete book. You'll receive the PDF instantly after payment.</div>
+        <div class="faq-body">Contact us on WhatsApp with the subject and chapter name. You'll receive the PDF instantly after payment.
+          <table class="price-table">
+              <thead><tr><th>Subject</th><th>Chapters</th><th>Per chapter</th><th>Full book</th></tr></thead>
+              <tbody>
+                  <tr><td>Physics</td><td>9</td><td>Rs 50</td><td>Rs 350</td></tr>
+                  <tr><td>Chemistry</td><td>19</td><td>Rs 30</td><td>Rs 500</td></tr>
+                  <tr><td>Computer Science</td><td>7</td><td>Rs 70</td><td>Rs 400</td></tr>
+              </tbody>
+          </table>
+        </div>
       </details>
       <details class="faq-item-acc">
         <summary>Is online tutoring available?</summary>
@@ -476,58 +378,56 @@
   </div>
 </section>
 
-<!-- Footer -->
-<footer class="site-footer">
-  <div class="footer-inner">
-    <div class="footer-brand">
-      <span class="footer-logo">Moqeet Academy</span>
-      <p>Free Class 9 &amp; 10 notes for Physics, Chemistry, and Computer Science. NBF syllabus aligned for FBISE, Punjab Board, and all Pakistan students.</p>
-    </div>
-    <div class="footer-col">
-      <h4>Quick Links</h4>
-      <ul>
-        <li><a href="/">Home</a></li>
-        <li><a href="/notes/">Free Notes</a></li>
-        <li><a href="/premium-notes/">Premium Notes</a></li>
-        <li><a href="/tutoring/">Online Tutoring</a></li>
-        <li><a href="/faq/">FAQ</a></li>
-        <li><a href="/contact/">Contact</a></li>
-      </ul>
-    </div>
-    <div class="footer-col">
-      <h4>Subjects</h4>
-      <ul>
-        <li><a href="/notes/class-9/physics/">Physics Notes</a></li>
-        <li><a href="/notes/class-9/chemistry/">Chemistry Notes</a></li>
-        <li><a href="/notes/class-9/computer-science/">Computer Science</a></li>
-      </ul>
-    </div>
-    <div class="footer-col">
-      <h4>Contact</h4>
-      <p>💬 <a href="https://wa.me/923315162406" target="_blank">+92 331 5162406</a></p>
-      <p>🌐 <a href="https://moqeet.com">moqeet.com</a></p>
-      <ul style="margin-top:10px;">
-        <li><a href="/privacy-policy/">Privacy Policy</a></li>
-        <li><a href="/contact/">Contact Form</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <p>© <span class="current-year"></span> Moqeet Academy. All rights reserved.</p>
-    <p>NBF Syllabus · FBISE · Punjab Board · All Pakistan</p>
-  </div>
-</footer>
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <!-- About Section -->
+                <div class="footer-section">
+                    <h3>Moqeet Academy</h3>
+                    <p>Free Class 9 and Class 10 notes for Physics, Chemistry, and Computer Science. NBF syllabus aligned for FBISE, Punjab Board, and all Pakistan students.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/notes/">Free Notes</a></li>
+                        <li><a href="/premium-notes/">Premium Notes</a></li>
+                        <li><a href="/tutoring/">Online Tutoring</a></li>
+                        <li><a href="/about/">About</a></li>
+                        <li><a href="/faq/">FAQ</a></li>
+                        <li><a href="/blog/">Blog</a></li>
+                    </ul>
+                </div>
+
+                <!-- Subjects -->
+                <div class="footer-section">
+                    <h3>Subjects</h3>
+                    <ul>
+                        <li><a href="/notes/class-9/physics/">Physics Notes</a></li>
+                        <li><a href="/notes/class-9/chemistry/">Chemistry Notes</a></li>
+                        <li><a href="/notes/class-9/computer-science/">Computer Science Notes</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>WhatsApp: <a href="https://wa.me/923315162406" target="_blank" rel="noopener noreferrer">+92 331 5162406</a></p>
+                    <p>Website: <a href="https://moqeet.com">https://moqeet.com</a></p>
+                    <p><a href="/contact/">Contact Form</a></p>
+                    <p><a href="/privacy-policy/">Privacy Policy</a></p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span class="current-year">2026</span> Moqeet Academy. All rights reserved. Free Class 9 &amp; 10 Notes for NBF Syllabus Pakistan.</p>
+            </div>
+        </div>
+    </footer>
 
 <script src="/assets/js/main.js"></script>
-<script>
-  document.getElementById('contact-form').addEventListener('submit', function(e) {
-    e.preventDefault();
-    const name    = document.getElementById('name').value;
-    const subject = document.getElementById('subject').value;
-    const message = document.getElementById('message').value;
-    const text    = `Assalam o Alaikum! My name is ${name}. Subject: ${subject}. Message: ${message}`;
-    window.open('https://wa.me/923315162406?text=' + encodeURIComponent(text), '_blank');
-  });
-</script>
 </body>
 </html>

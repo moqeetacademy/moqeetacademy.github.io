@@ -9,41 +9,28 @@
     <link rel="canonical" href="https://moqeet.com/notes/class-9/computer-science/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/assets/css/style.css">
-<style>
-    /* ── Unified Site Header ── */
-    .site-header{background:var(--green);color:#fff;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;box-shadow:0 2px 12px rgba(0,0,0,.15)}
-    .header-container{display:flex;align-items:center;justify-content:space-between;width:100%;gap:16px}
-    .header-container .logo a{font-family:'Fraunces',serif;font-size:1.4rem;font-weight:700;color:#f59e0b;text-decoration:none}
-    .main-nav ul{list-style:none;display:flex;gap:20px;padding:0;margin:0}
-    .main-nav ul li a{color:#cde8d8;font-size:.9rem;font-weight:500;text-decoration:none}
-    .main-nav ul li a:hover,.main-nav ul li a.active{color:#fff;text-decoration:none}
-    .header-cta .cta-btn-nav{background:#f59e0b;color:#fff;padding:8px 18px;border-radius:6px;font-size:.85rem;font-weight:600;white-space:nowrap;text-decoration:none;display:inline-block}
-    .header-cta .cta-btn-nav:hover{background:#d97706;text-decoration:none;color:#fff}
-    @media(max-width:700px){.main-nav{display:none}}
-</style>
 </head>
 <body>
-    <header class="site-header">
-  <div class="header-container">
-    <div class="logo">
-      <a href="/">Moqeet Academy</a>
-    </div>
-    <nav class="main-nav">
-      <ul>
-        <li><a href="/">Home</a></li>
-        <li><a href="/notes/class-9/physics/">Physics Notes</a></li>
-        <li><a href="/notes/class-9/chemistry/">Chemistry Notes</a></li>
-        <li><a href="/notes/class-9/computer-science/" class="active">Computer Science Notes</a></li>
-        <li><a href="/tutoring/">Online Tutoring</a></li>
-      </ul>
-    </nav>
-    <div class="header-cta">
-      <a href="https://wa.me/923315162406" target="_blank" class="cta-btn-nav">Free Trial Class</a>
-    </div>
-  </div>
-</header>
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <nav class="container">
+            <div class="navbar">
+                <a href="/" class="logo">Moqeet <span>Academy</span></a>
+                <ul class="nav-menu">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/notes/">Notes</a></li>
+                    <li><a href="/premium-notes/">Premium Notes</a></li>
+                    <li><a href="/tutoring/">Tutoring</a></li>
+                    <li><a href="/about/">About</a></li>
+                    <li><a href="/blog/">Blog</a></li>
+                    <li><a href="/contact/">Contact</a></li>
+                </ul>
+                <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">☰</button>
+            </div>
+        </nav>
+    </header>
 
     <nav class="breadcrumb">
         <div class="container">
@@ -117,9 +104,55 @@
         </div>
     </section>
 
+    <!-- FOOTER -->
     <footer>
-  <p>© <span class="current-year"></span> Moqeet Academy. All rights reserved. | <a href='/faq/'>FAQ</a> | <a href='/privacy-policy/'>Privacy Policy</a> | <a href='/contact/'>Contact</a></p>
-</footer>
+        <div class="container">
+            <div class="footer-content">
+                <!-- About Section -->
+                <div class="footer-section">
+                    <h3>Moqeet Academy</h3>
+                    <p>Free Class 9 and Class 10 notes for Physics, Chemistry, and Computer Science. NBF syllabus aligned for FBISE, Punjab Board, and all Pakistan students.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/notes/">Free Notes</a></li>
+                        <li><a href="/premium-notes/">Premium Notes</a></li>
+                        <li><a href="/tutoring/">Online Tutoring</a></li>
+                        <li><a href="/about/">About</a></li>
+                        <li><a href="/faq/">FAQ</a></li>
+                        <li><a href="/blog/">Blog</a></li>
+                    </ul>
+                </div>
+
+                <!-- Subjects -->
+                <div class="footer-section">
+                    <h3>Subjects</h3>
+                    <ul>
+                        <li><a href="/notes/class-9/physics/">Physics Notes</a></li>
+                        <li><a href="/notes/class-9/chemistry/">Chemistry Notes</a></li>
+                        <li><a href="/notes/class-9/computer-science/">Computer Science Notes</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>WhatsApp: <a href="https://wa.me/923315162406" target="_blank" rel="noopener noreferrer">+92 331 5162406</a></p>
+                    <p>Website: <a href="https://moqeet.com">https://moqeet.com</a></p>
+                    <p><a href="/contact/">Contact Form</a></p>
+                    <p><a href="/privacy-policy/">Privacy Policy</a></p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span class="current-year">2026</span> Moqeet Academy. All rights reserved. Free Class 9 &amp; 10 Notes for NBF Syllabus Pakistan.</p>
+            </div>
+        </div>
+    </footer>
 
     <script src="/assets/js/main.js"></script>
 </body>

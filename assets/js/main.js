@@ -1,6 +1,11 @@
 // Moqeet Academy - Main JavaScript File
 // WhatsApp: +923315162406
 
+// ===== ALWAYS USE HTTPS =====
+if (window.location.protocol === 'http:' && /(^|\.)moqeet\.com$/.test(window.location.hostname)) {
+    window.location.replace('https:' + window.location.href.substring(5));
+}
+
 document.addEventListener('DOMContentLoaded', function() {
 
     // ===== MOBILE MENU TOGGLE =====
@@ -144,6 +149,8 @@ document.addEventListener('DOMContentLoaded', function() {
             const name = this.querySelector('[name="name"]').value.trim();
             const email = this.querySelector('[name="email"]').value.trim();
             const message = this.querySelector('[name="message"]').value.trim();
+            const subjectField = this.querySelector('[name="subject"]');
+            const subject = subjectField ? subjectField.options[subjectField.selectedIndex].text : '';
 
             if (!name || !email || !message) {
                 alert('Please fill in all fields');
@@ -156,7 +163,7 @@ document.addEventListener('DOMContentLoaded', function() {
             }
 
             // Redirect to WhatsApp with pre-filled message
-            const whatsappMessage = `Name: ${name}%0AEmail: ${email}%0AMessage: ${message}`;
+            const whatsappMessage = encodeURIComponent(`Assalam o Alaikum!\nName: ${name}\nEmail: ${email}\nSubject: ${subject}\nMessage: ${message}`);
             window.open(`https://wa.me/923315162406?text=${whatsappMessage}`, '_blank');
 
             // Reset form
@@ -203,8 +210,9 @@ document.addEventListener('DOMContentLoaded', function() {
             if (entry.isIntersecting && !hasAnimated) {
                 hasAnimated = true;
                 statNumbers.forEach(stat => {
-                    const target = parseInt(stat.textContent);
-                    animateCounter(stat, 0, target, 2000);
+                    const target = parseInt(stat.textContent, 10);
+                    const suffix = stat.textContent.trim().replace(/^\d+/, '');
+                    animateCounter(stat, 0, target, 2000, suffix);
                 });
             }
         });
@@ -215,7 +223,7 @@ document.addEventListener('DOMContentLoaded', function() {
         statsObserver.observe(statsSection);
     }
 
-    function animateCounter(element, start, end, duration) {
+    function animateCounter(element, start, end, duration, suffix) {
         const range = end - start;
         const increment = range / (duration / 16);
         let current = start;
@@ -223,10 +231,10 @@ document.addEventListener('DOMContentLoaded', function() {
         const timer = setInterval(() => {
             current += increment;
             if (current >= end) {
-                element.textContent = end + '+';
+                element.textContent = end + suffix;
                 clearInterval(timer);
             } else {
-                element.textContent = Math.floor(current) + '+';
+                element.textContent = Math.floor(current) + suffix;
             }
         }, 16);
     }
@@ -263,9 +271,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // ===== AUTO YEAR IN FOOTER =====
     document.querySelectorAll('.current-year').forEach(el => {
-        if (!el.textContent.trim()) {
-            el.textContent = new Date().getFullYear();
-        }
+        el.textContent = new Date().getFullYear();
     });
 
 });
